@@ -18,3 +18,6 @@ Welcome to the kayAndBee wiki!
 <fake@example.com>
 
 ![Check out this COOL penguin!](/images/penguins.jpg)
+
+Second-level Header Text
+---------------
