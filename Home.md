@@ -16,3 +16,5 @@ Welcome to the kayAndBee wiki!
 
 <https://www.markdownguide.org>
 <fake@example.com>
+
+![Check out this COOL penguin!](/images/penguins.jpg)
